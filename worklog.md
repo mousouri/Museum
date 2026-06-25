@@ -55,3 +55,31 @@ Verification (Agent Browser end-to-end, desktop 1440x900 + mobile 390x844):
 
 Stage Summary:
 - Platform complete and browser-verified end-to-end. 16/16 images, 5 interactive features, dark gallery theme, sticky header/footer, fully responsive. All in /home/z/my-project.
+
+---
+Task ID: 11-19
+Agent: main (orchestrator)
+Task: Add collection grid, artwork detail view, and comparison tool to the museum platform.
+
+Work Log:
+- Created src/lib/collection.ts: unified CollectionPiece type + 13 pieces with rich metadata (title, artist, year, movement, medium, dimensions, image, accent, gallery, blurb, description, provenance array, conservatorNotes, audioTrackId, relatedIds). Derived movements list + getPiece/getRelated helpers.
+- Created src/lib/museum-store.ts: Zustand store with detailId/openDetail/closeDetail + compareIds/toggleCompare/removeFromCompare/clearCompare + compareOpen/openCompare/closeCompare. Max 2 compare (replaces oldest on 3rd add).
+- Built src/components/museum/magnifiable-image.tsx: reusable magnifier with sync support. externalPos prop drives lens in sync mode (derived during render, no setState-in-effect); local cursor drives it otherwise. Gold ring + crosshair + dimmed backdrop.
+- Built src/components/museum/collection-grid.tsx: filter pills (All + 10 movements), search input (title/artist/movement), responsive grid of 13 cards (4:5 aspect images, movement badge, hover "View Record" overlay, Details link + compare +/- toggle). Chronological sort by yearNum.
+- Built src/components/museum/artwork-detail-dialog.tsx: shadcn Dialog (max-w-5xl) with MagnifiableImage (4x + toggle), title/artist/movement, full description, Conservator's Notes box, inline audio track link, Object Record metadata table, Provenance timeline, Add-to-comparison button, Related Works horizontal scroll (clickable -> opens that detail). Uses VisuallyHidden for DialogTitle.
+- Built src/components/museum/comparison-tool.tsx: Dialog (max-w-7xl) with two MagnifiableImage panels side by side. Synced magnifier toggle (Link2/Unlink icon) - when on, sharedPos state drives both lenses at same relative %. Shared zoom selector (2/3/5x). Per-panel remove button. At-a-Glance comparison table (movement/artist/date/medium/dimensions) with same-value dimming. Year-gap summary text.
+- Built src/components/museum/compare-tray.tsx: fixed bottom-center floating tray. Shows when compareIds > 0 and comparison not open. Thumbnail slots (2 max, dashed empty slot), Clear button, Compare button (disabled until 2 selected).
+- Updated src/app/page.tsx: added Collection section after Timeline (Divider "Browse"), added Collection to NAV, rendered ArtworkDetailDialog + ComparisonTool + CompareTray as page-level overlays.
+- Fixed lint (2 setState-in-effect): detail dialog uses render-time adjustment (lastDetailId pattern) to reset magnifier; magnifiable-image derives cursor from externalPos during render instead of mirroring to state.
+
+Verification (Agent Browser end-to-end, desktop 1440x900 + mobile 390x844):
+- Page loads clean: no errors, no hydration warnings, HTTP 200.
+- Collection grid: 13 cards render. Filter by Impressionism -> 2 cards (correct). Search "vanitas" -> filters correctly. Reset works.
+- Detail dialog: opens on card click. VLM + JS confirmed all sections present: title, description, Conservator's Notes, Object Record table, Provenance timeline, Related Works, Add-to-comparison button. Related works clickable (opens new detail).
+- Comparison flow: add 2 cards via +/- buttons -> floating tray appears with 2 thumbnails. Click Compare -> overlay opens with 2 panels side by side. Synced magnifier: VLM confirmed both lenses appear when hovering left image. Sync toggle + 2x/3x/5x zoom controls present. At-a-Glance table with movement/artist/date/medium/dimensions + year-gap summary text confirmed. Close returns to tray (items persist). Clear removes all.
+- Mobile (390px): 13 cards, no horizontal overflow (scrollWidth=clientWidth=390).
+- Fresh reload: no compare tray (correct - state resets).
+- bun run lint: 0 errors, 0 warnings. dev.log: no runtime errors.
+
+Stage Summary:
+- Three new features complete and browser-verified: browsable collection grid (filter+search), artwork detail dialog (magnifiable image + provenance + conservator notes + related works), and side-by-side comparison tool with synced magnifier. The site now has 8 interactive sections + 2 modals + 1 floating tray. All managed by a Zustand store. Lint clean, no hydration errors, fully responsive.

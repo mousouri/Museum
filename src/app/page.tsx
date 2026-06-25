@@ -7,11 +7,16 @@ import { MagnifierLens } from "@/components/museum/magnifier-lens";
 import { GenreTimeline } from "@/components/museum/genre-timeline";
 import { VirtualTour } from "@/components/museum/virtual-tour";
 import { AudioGuide } from "@/components/museum/audio-guide";
+import { CollectionGrid } from "@/components/museum/collection-grid";
+import { ArtworkDetailDialog } from "@/components/museum/artwork-detail-dialog";
+import { ComparisonTool } from "@/components/museum/comparison-tool";
+import { CompareTray } from "@/components/museum/compare-tray";
 
 const NAV = [
   { href: "#hero", label: "Spotlight" },
   { href: "#magnifier", label: "Magnifier" },
   { href: "#timeline", label: "Timeline" },
+  { href: "#collection", label: "Collection" },
   { href: "#tour", label: "Tour" },
   { href: "#audio", label: "Audio Guide" },
 ];
@@ -208,12 +213,19 @@ export default function Home() {
         <MagnifierLens />
         <Divider label="Contextualise" />
         <GenreTimeline />
+        <Divider label="Browse" />
+        <CollectionGrid />
         <Divider label="Enter" />
         <VirtualTour />
         <Divider label="Listen" />
         <AudioGuide />
       </main>
       <Footer />
+
+      {/* Overlays (modals + floating tray) */}
+      <ArtworkDetailDialog />
+      <ComparisonTool />
+      <CompareTray />
     </div>
   );
 }
