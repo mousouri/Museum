@@ -66,7 +66,7 @@ function Header() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-serif text-lg font-semibold tracking-wide text-foreground">
-              LUMEN
+              SENZIA
             </span>
             <span className="text-[9px] uppercase tracking-museum text-muted-foreground">
               Museum of Art History
@@ -137,7 +137,7 @@ function Footer() {
                 <Gem className="h-3.5 w-3.5 rotate-45" />
               </span>
               <span className="font-serif text-lg font-semibold text-foreground">
-                LUMEN
+                SENZIA
               </span>
             </div>
             <p className="mt-4 max-w-xs text-xs leading-relaxed text-muted-foreground">
@@ -181,7 +181,7 @@ function Footer() {
               Connect
             </h4>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-              <li>membership@lumen.museum</li>
+              <li>membership@senzia.museum</li>
               <li>Press inquiries</li>
               <li>Education & tours</li>
               <li className="pt-1 text-foreground/80">Newsletter</li>
@@ -191,7 +191,7 @@ function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border/40 pt-6 sm:flex-row">
           <p className="text-[11px] text-muted-foreground/70">
-            © {new Date().getFullYear()} Lumen Museum of Art History. A
+            © {new Date().getFullYear()} Senzia Museum of Art History. A
             fictional educational project.
           </p>
           <p className="text-[11px] uppercase tracking-museum text-muted-foreground/60">

@@ -24,9 +24,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lumen — Museum of Art History",
+  title: "Senzia — Museum of Art History",
   description:
-    "Lumen is a digital museum of art history. Cross-fade spotlight masterpieces, inspect details under a conservator's lens, trace eight centuries on a proportional timeline, walk the galleries in a drag-to-look virtual tour, and listen to guided commentary.",
+    "Senzia is a digital museum of art history. Cross-fade spotlight masterpieces, inspect details under a conservator's lens, trace eight centuries on a proportional timeline, walk the galleries in a drag-to-look virtual tour, and listen to guided commentary.",
   keywords: [
     "art history",
     "museum",
@@ -36,17 +36,17 @@ export const metadata: Metadata = {
     "virtual gallery",
     "audio guide",
   ],
-  authors: [{ name: "Lumen Museum" }],
+  authors: [{ name: "Senzia Museum" }],
   openGraph: {
-    title: "Lumen — Museum of Art History",
+    title: "Senzia — Museum of Art History",
     description:
       "A digital museum of art history: spotlight masterpieces, magnify brushwork, trace eight centuries, walk the galleries, and listen to the audio guide.",
-    siteName: "Lumen Museum",
+    siteName: "Senzia Museum",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lumen — Museum of Art History",
+    title: "Senzia — Museum of Art History",
     description:
       "A digital museum of art history: spotlight masterpieces, magnify brushwork, trace eight centuries, walk the galleries, and listen to the audio guide.",
   },

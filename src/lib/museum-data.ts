@@ -1,5 +1,5 @@
 /**
- * Lumen Museum of Art History — shared content layer.
+ * Senzia Museum of Art History — shared content layer.
  * All artwork titles and artists below are invented for this fictional
  * educational museum. Image files live in /public/gallery.
  */

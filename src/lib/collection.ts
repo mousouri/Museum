@@ -1,5 +1,5 @@
 /**
- * Lumen Museum — the browsable collection.
+ * Senzia Museum — the browsable collection.
  * A unified array of all 13 artworks on display, each with full metadata
  * for the collection grid, detail view, and comparison tool.
  *
@@ -47,7 +47,7 @@ export const collection: CollectionPiece[] = [
       { year: "1485", note: "Commissioned for the Capponi chapel, Florence" },
       { year: "1631", note: "Transferred to the Aldobrandini collection, Rome" },
       { year: "1812", note: "Recorded in the Orleans inventory, Paris" },
-      { year: "1934", note: "Acquired by the Lumen Museum at auction" },
+      { year: "1934", note: "Acquired by the Senzia Museum at auction" },
     ],
     conservatorNotes:
       "X-radiography reveals a complete underdrawing in metalpoint, with the angel's right hand repositioned twice during painting. The gold halo is leaf, not paint. A 1987 cleaning removed discoloured varnish without loss to the original glazes.",
@@ -74,7 +74,7 @@ export const collection: CollectionPiece[] = [
       { year: "1640", note: "Painted in the circle of the Utrecht Caravaggisti" },
       { year: "1718", note: "Hung in a private study in Leiden" },
       { year: "1894", note: "Sold at Christie's, London" },
-      { year: "1952", note: "Donated to the Lumen Museum by the Hale family" },
+      { year: "1952", note: "Donated to the Senzia Museum by the Hale family" },
     ],
     conservatorNotes:
       "Infrared reflectography shows no underdrawing — the artist worked directly in dark tones, building form from shadow outward. The candle flame was repainted at least once; the current flame is slightly smaller than the original. Wax impasto in the highlights is intact and stable.",
@@ -101,7 +101,7 @@ export const collection: CollectionPiece[] = [
       { year: "1899", note: "Painted at Giverny, studio of the French School" },
       { year: "1905", note: "Exhibited at the Salon d'Automne, Paris" },
       { year: "1923", note: "Private collection, Lyon" },
-      { year: "1968", note: "Acquired by the Lumen Museum" },
+      { year: "1968", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The canvas is unlined, preserving the original surface texture. Cadmium yellow in the highlights has shown minor fading. Cross-section analysis confirms the use of a lead-white ground typical of the period. No retouching has been necessary since 1968.",
@@ -128,7 +128,7 @@ export const collection: CollectionPiece[] = [
       { year: "1958", note: "Painted in a studio on Tenth Street, New York" },
       { year: "1962", note: "First exhibited at the Stable Gallery" },
       { year: "1971", note: "Private collection, Connecticut" },
-      { year: "1995", note: "Acquired by the Lumen Museum" },
+      { year: "1995", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The enamel paint has developed fine craquelure in the thickest passages, consistent with its drying properties. The canvas is unprimed in the lower right quadrant, a deliberate choice by the artist. Surface dust is removed annually with a soft brush; no varnish has ever been applied.",
@@ -156,7 +156,7 @@ export const collection: CollectionPiece[] = [
       { year: "1701", note: "Inventory of a merchant's home, Amsterdam" },
       { year: "1859", note: "Acquired by a private collector in The Hague" },
       { year: "1941", note: "Hidden during wartime; recovered 1946" },
-      { year: "1973", note: "Acquired by the Lumen Museum" },
+      { year: "1973", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The oak panel is in exceptional condition with no warping. The lemon peel retains visible impasto ridges from the original brushwork. X-ray shows the skull was enlarged during painting — the artist gave it more presence as the composition developed. The silver goblet contains traces of real silver powder mixed into the paint.",
@@ -183,7 +183,7 @@ export const collection: CollectionPiece[] = [
       { year: "1320", note: "Commissioned for a convent church, Lower Rhine" },
       { year: "1566", note: "Hidden during the Beeldenstorm" },
       { year: "1803", note: "Secularised with the convent" },
-      { year: "1928", note: "Acquired by the Lumen Museum" },
+      { year: "1928", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The gold leaf is original and remarkably intact, protected by the closed wings for centuries. The panel has a vertical crack repaired in the 19th century with a butterfly insert. Tempera colours remain vivid due to the absence of varnish discolouration. The hinges are original iron, still functional.",
@@ -209,7 +209,7 @@ export const collection: CollectionPiece[] = [
       { year: "1460", note: "Painted as a fresco in a Florentine palazzo" },
       { year: "1820", note: "Detached from the wall and transferred to canvas" },
       { year: "1888", note: "Acquired by a dealer in Florence" },
-      { year: "1947", note: "Acquired by the Lumen Museum" },
+      { year: "1947", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The transfer from fresco to canvas has preserved the composition but flattened the surface texture. Pentimenti visible in raking light show the vanishing point was adjusted during painting. The blue of the master's robe is azurite, now slightly greened by the binding medium. Areas of loss along the bottom edge were inpainted in 1961.",
@@ -235,7 +235,7 @@ export const collection: CollectionPiece[] = [
       { year: "1620", note: "Painted for a Roman church, high altarpiece" },
       { year: "1798", note: "Removed during the French occupation" },
       { year: "1842", note: "Private collection, Genoa" },
-      { year: "1936", note: "Acquired by the Lumen Museum" },
+      { year: "1936", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The large canvas has been lined twice; the current lining dates to 1955. The golden light is built from multiple translucent glazes of lead-tin yellow and ochre. A tear in the lower right (1.2 m) was repaired before acquisition. The original frame is lost; the current frame is a 19th-century replacement.",
@@ -262,7 +262,7 @@ export const collection: CollectionPiece[] = [
       { year: "1789", note: "Sequestered during the Revolution" },
       { year: "1815", note: "Restored to the family" },
       { year: "1901", note: "Sold at auction, Paris" },
-      { year: "1959", note: "Acquired by the Lumen Museum" },
+      { year: "1959", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The varnish has yellowed slightly, warming the already-pastel palette. The pinks are a mixture of carmine and lead white, stable but light-sensitive. A water stain in the upper left corner dates from the 19th century. The canvas was relined in 1920 using a glue-paste method.",
@@ -288,7 +288,7 @@ export const collection: CollectionPiece[] = [
       { year: "1795", note: "Painted in the studio of a Parisian neoclassicist" },
       { year: "1812", note: "Hung in a government building" },
       { year: "1873", note: "Transferred to a national collection" },
-      { year: "1944", note: "Acquired by the Lumen Museum" },
+      { year: "1944", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The painting is in excellent condition, with a smooth, almost enamel-like surface. The artist used a restricted palette of earth pigments and lead white. Infrared shows precise underdrawing in every figure. A small area of flaking in the lower left was consolidated in 1982.",
@@ -314,7 +314,7 @@ export const collection: CollectionPiece[] = [
       { year: "1825", note: "Painted in the circle of the German Romantics" },
       { year: "1860", note: "Private collection, Dresden" },
       { year: "1920", note: "Acquired by a collector in Munich" },
-      { year: "1961", note: "Acquired by the Lumen Museum" },
+      { year: "1961", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The dark passages have suffered from bituminous paint deterioration, causing a subtle crackle pattern in the mountain's shadow. The figure on the cliff is barely visible to the naked eye but is clearly present in X-ray. The sky was painted wet-into-wet in a single session.",
@@ -340,7 +340,7 @@ export const collection: CollectionPiece[] = [
       { year: "1886", note: "Painted in the countryside near Giverny" },
       { year: "1891", note: "Exhibited at Durand-Ruel, Paris" },
       { year: "1910", note: "Private collection, Boston" },
-      { year: "1970", note: "Acquired by the Lumen Museum" },
+      { year: "1970", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The canvas is unlined and retains its original tacking margins. The grass was painted with short, rapid strokes of viridian and chrome yellow. A faint fingerprint in the upper right corner is likely the artist's. No varnish present; the surface is matte as intended.",
@@ -366,7 +366,7 @@ export const collection: CollectionPiece[] = [
       { year: "1912", note: "Painted in a studio at Montmartre" },
       { year: "1916", note: "Collected by a dealer in the rue Lafitte" },
       { year: "1934", note: "Private collection, Zurich" },
-      { year: "1981", note: "Acquired by the Lumen Museum" },
+      { year: "1981", note: "Acquired by the Senzia Museum" },
     ],
     conservatorNotes:
       "The surface includes areas of simulated collage (painted newspaper text) rather than actual pasted paper. The faceted planes were built up in thin, opaque layers. A fine network of age craquelure is present but stable. The original frame is a simple strip frame, consistent with the period.",
